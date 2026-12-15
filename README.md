@@ -1,5 +1,14 @@
 # Incremark
 
+> [!IMPORTANT]
+> **本仓库已归档。Incremark 的开发和维护已迁至 [@quirekit/incremark](https://github.com/quirekit/quirekit/tree/main/packages/incremark)。**
+>
+> 旧版按块解析流式 Markdown，通常只重新解析末尾的内容。如果链接定义在后文才出现，旧版有时会把链接加在错误的文字上。我们已基于 **Lezer** 全面重写增量解析引擎。新版会根据语法上下文重新解析受影响的内容，复用其余的语法树片段。
+>
+> 新版 API 与旧版不同。下文的安装命令、示例和性能数据仅适用于旧版。
+>
+> [新版文档](https://markdown.quirekit.com/) · [Vue 快速开始](https://markdown.quirekit.com/guide/getting-started/) · [React 接入](https://markdown.quirekit.com/guide/react/) · [新旧方案对比](https://markdown.quirekit.com/guide/comparison/) · [反馈问题](https://github.com/quirekit/quirekit/issues)
+
 增量式 Markdown 解析器，专为 AI 流式输出设计。
 
 [![npm version](https://img.shields.io/npm/v/@incremark/core)](https://www.npmjs.com/package/@incremark/core)

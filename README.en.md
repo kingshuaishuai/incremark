@@ -1,5 +1,14 @@
 # Incremark
 
+> [!IMPORTANT]
+> **This repository is archived. Development and maintenance continue in [@quirekit/incremark](https://github.com/quirekit/quirekit/tree/main/packages/incremark).**
+>
+> The original parser split streaming Markdown into blocks and usually reparsed only the end of the document. When a link definition arrived later, the parser could turn the wrong words into a link. We rebuilt the incremental parser around **Lezer**. It uses the surrounding syntax to reparse affected passages and reuse the rest of the syntax tree.
+>
+> The new API differs from the old one. The installation commands, examples, and benchmarks below apply only to the archived version.
+>
+> [Documentation](https://markdown.quirekit.com/en/) · [Vue quick start](https://markdown.quirekit.com/en/guide/getting-started/) · [React guide](https://markdown.quirekit.com/en/guide/react/) · [How the parsers compare](https://markdown.quirekit.com/en/guide/comparison/) · [Report an issue](https://github.com/quirekit/quirekit/issues)
+
 Incremental Markdown parser designed for AI streaming output.
 
 [![npm version](https://img.shields.io/npm/v/@incremark/core)](https://www.npmjs.com/package/@incremark/core)
